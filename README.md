@@ -1,4 +1,4 @@
-[![Physics - GameSpice addon](docs/banner.png)](https://moddingcommunity.com/a/55-gs-physics)
+[![Physics - GameSpice addon](https://raw.githubusercontent.com/gamespice-platform/physics/main/docs/banner.png)](https://moddingcommunity.com/a/55-gs-physics)
 
 Named collision layers and named physics settings for Godot, so you stop writing `1 << 3 | 1 << 7` and stop hunting through `ProjectSettings` for solver numbers.
 
