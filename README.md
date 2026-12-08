@@ -8,12 +8,27 @@ Named collision layers and named physics settings for Godot, so you stop writing
 
 The addon only decides what Godot is told. Godot still does the simulation.
 
-## Install
+## What it does
+
+| Feature | State |
+| --- | --- |
+| Named collision layouts: `shooter_3d`, `sandbox_3d`, `platformer_2d`, `top_down_2d`, custom | Works |
+| Collision relations declared once and made symmetric; unknown layer name is a build error | Works |
+| Physics profiles: `arcade_shooter`, `grounded`, `sandbox`, `floaty_platformer`, `top_down` | Works |
+| Profile values overridden by JSON, environment or command line (`GSConfig`) | Works |
+| Surface definitions | Works |
+
+## Install / Getting started
 
 1. Copy `addons/gs_physics/` and `addons/gs_core/` into your project.
 2. Enable both in *Project > Project Settings > Plugins*.
 
 Needs Godot 4.7 or newer.
+
+```bash
+git clone https://github.com/gamespice-platform/physics
+cp -r physics/addons/gs_physics your-project/addons/   # then enable the plugin; copy gs_core too
+```
 
 ## Use
 
