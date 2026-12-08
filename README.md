@@ -100,3 +100,15 @@ The whole collection is at [zeesgames.com](https://zeesgames.com).
 Part of the [**GameSpice**](https://gamespice.net) platform: a family of Godot addons, MIT licensed and built with Claude Code. The headless suite is `res://examples/physics_selftest.tscn`. The addon is used in play: the games in [Zee's Games](https://zeesgames.com) are built on GameSpice addons and run on live servers. If you hit a problem, please [open an issue](https://github.com/gamespice-platform/physics/issues).
 
 MIT licence, see [LICENSE](LICENSE). The only closed part of the [**GameSpice**](https://gamespice.net) platform is the web back end; you can use your own instead of GameSpice's.
+
+## Status: work in progress
+
+GameSpice is large and still a big work in progress, in active development. A lot of it works, but it is not ready for general use yet. APIs, addon versions and layouts can change, so expect rough edges and breaking changes. No dates are promised.
+
+It is also a very large codebase: 94 public repositories in this organisation, many addons and many games built on them, and about 3,100 lines of code in this repo. That size is a big part of why things take time to finish and polish.
+
+- Works today: Named collision layers and named physics settings for Godot, so you stop writing `1 << 3 | 1 << 7` and stop hunting through `ProjectSettings` for solver numbers.
+- Tested: headless suite `physics_selftest.tscn`.
+- In use: games in Zee's Games run it on live servers.
+- Not ready: the API is still moving; the latest tag is `v0.1.13` and any tag can still bring breaking changes.
+- Problems and plans: [issue tracker](https://github.com/gamespice-platform/physics/issues).
