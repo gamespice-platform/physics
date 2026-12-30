@@ -1,3 +1,5 @@
+<p align="right"><a href="../README.md">← Back to README</a></p>
+
 # Physics space queries and threads
 
 Godot's `physics/3d/run_on_separate_thread` makes `PhysicsDirectSpaceState` accessible only during the physics step, so every query has to run inside the `_physics_process` chain (or the engine's physics callbacks). Neither addon here owns a tick: no `_process`, no input handler, no deferred call or `await` in any file that queries. Whether a query runs in the step is decided by the caller. Design and measurements: `~/docs/server-threading.md` (nightly `server-physics-thread-1`).

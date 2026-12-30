@@ -1,3 +1,5 @@
+<p align="right"><a href="../README.md">← Back to README</a></p>
+
 # GameSpice Physics history
 
 Kept because the bug could come back. The live rules are in [design.md](design.md).

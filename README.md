@@ -110,6 +110,12 @@ These games vendor it:
 
 The whole collection is at [zeesgames.com](https://zeesgames.com).
 
+## Documentation
+
+- [`docs/design.md`](docs/design.md): Why the addon is shaped the way it is, and why the obvious alternative is wrong at each point.
+- [`docs/history.md`](docs/history.md): Kept because the bug could come back.
+- [`docs/threading.md`](docs/threading.md): Godot's physics/3d/run_on_separate_thread makes PhysicsDirectSpaceState accessible only during the physics step, so every query has to run inside...
+
 ## Status
 
 GameSpice is still a big work in progress and in active development. A lot of it works, but it is not ready yet.
