@@ -2,6 +2,8 @@
 
 Named collision layers and named physics settings for Godot, so you stop writing `1 << 3 | 1 << 7` and stop hunting through `ProjectSettings` for solver numbers.
 
+Requires Godot 4.7+.
+
 - **Layouts** give each collision layer a name and declare who collides with whom once.
 - **Profiles** are physics settings (tick rate, gravity, solver iterations) named for how they feel. A dedicated server can switch profile from the command line.
 - **Surfaces** map a collider to a material (friction, restitution, impact sound), so a ray hit can tell you it hit concrete.
@@ -23,7 +25,7 @@ The addon only decides what Godot is told. Godot still does the simulation.
 1. Copy `addons/gs_physics/` and `addons/gs_core/` into your project.
 2. Enable both in *Project > Project Settings > Plugins*.
 
-Needs Godot 4.7 or newer.
+Needs Godot 4.7+.
 
 ```bash
 git clone https://github.com/gamespice-platform/physics
