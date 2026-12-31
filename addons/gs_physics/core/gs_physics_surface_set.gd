@@ -176,12 +176,10 @@ func apply(body: CollisionObject3D, surface_id: StringName, extra_meta_keys: Arr
 	return GSResult.success(null)
 
 
-## The id [method apply] recorded on a node, or empty.
+## The id [method apply] recorded on a node, or empty. GameSpice Sim knows this function as a `material_fn` and reads the
+## node itself, so no shot calls it.
 static func material_of(node: Object) -> StringName:
-	if node is Node and (node as Node).has_meta(META_MATERIAL):
-		var m: Variant = (node as Node).get_meta(META_MATERIAL)
-		return m if m is StringName else StringName(str(m))  # perf-lint: allow string_build only for non-StringName meta
-	return &""
+	return GSSimPhysicsSurface.material_of(node)
 
 
 func ids() -> Array[StringName]:
