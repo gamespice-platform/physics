@@ -56,6 +56,7 @@ func build() -> GSResult:
 	return GSResult.success(null)
 
 
+# hot-script: hook asked only for a subclass that overrides it. Per-tick work here: WRITE IT IN RUST.
 func _ensure_built() -> void:
 	if not _built or _by_id.size() == 0:
 		var res := build()
@@ -69,6 +70,7 @@ func has(surface_id: StringName) -> bool:
 
 
 ## The surface with this id, or the fallback. Never null once [method build] has passed.
+# hot-script: hook asked only for a subclass that overrides it. Per-tick work here: WRITE IT IN RUST.
 func get_surface(surface_id: StringName) -> GSPhysicsSurface:
 	_ensure_built()
 
