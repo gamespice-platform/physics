@@ -32,6 +32,7 @@ func _init(p_layout: GSPhysicsLayout = null, p_surfaces: GSPhysicsSurfaceSet = n
 ## Empty dictionary for a miss, which is Godot's own convention and is why this does not
 ## return a [GSResult]: a ray that hits nothing is not a failure, it is an answer, and
 ## wrapping it would make every call site branch twice.
+# hot-script: hook the native shot path does this itself; the script is for an overridden trace or a direct call on an event. Per-tick work here: WRITE IT IN RUST.
 func ray_3d(
 	world: World3D,
 	from: Vector3,
@@ -60,6 +61,7 @@ func ray_3d(
 ## Separate from [method ray_3d] because the mask is the part people get wrong, and
 ## because a shot that stops on its own hitbox is a bug this family has already shipped
 ## once in a different addon.
+# hot-script: hook the native shot path does this itself; the script is for an overridden trace or a direct call on an event. Per-tick work here: WRITE IT IN RUST.
 func shot_3d(
 	world: World3D,
 	from: Vector3,
@@ -78,6 +80,7 @@ func shot_3d(
 
 
 ## Every body overlapping a sphere. What a grenade asks.
+# hot-script: hook the native shot path does this itself; the script is for an overridden trace or a direct call on an event. Per-tick work here: WRITE IT IN RUST.
 func sphere_3d(
 	world: World3D,
 	centre: Vector3,
@@ -110,6 +113,7 @@ func sphere_3d(
 ##
 ## The one-line version of the question every AI, every objective and every spawn
 ## selector asks, and the one people re-implement with a different mask each time.
+# hot-script: hook the native shot path does this itself; the script is for an overridden trace or a direct call on an event. Per-tick work here: WRITE IT IN RUST.
 func line_of_sight_3d(
 	world: World3D,
 	from: Vector3,
@@ -130,6 +134,7 @@ func line_of_sight_3d(
 
 # --- 2D ---------------------------------------------------------------------
 
+# hot-script: hook the native shot path does this itself; the script is for an overridden trace or a direct call on an event. Per-tick work here: WRITE IT IN RUST.
 func ray_2d(
 	world: World2D,
 	from: Vector2,
@@ -151,6 +156,7 @@ func ray_2d(
 	return _decorate(world.direct_space_state.intersect_ray(params))
 
 
+# hot-script: hook the native shot path does this itself; the script is for an overridden trace or a direct call on an event. Per-tick work here: WRITE IT IN RUST.
 func circle_2d(
 	world: World2D,
 	centre: Vector2,
