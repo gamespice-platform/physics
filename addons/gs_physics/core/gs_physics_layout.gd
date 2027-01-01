@@ -101,6 +101,7 @@ func build() -> GSResult:
 	return GSResult.success(null)
 
 
+# hot-script: hook asked by gs-sim only where a game overrides it. Per-tick work here: WRITE IT IN RUST.
 func _ensure_built() -> void:
 	if not _built or _by_id.size() != layers.size():
 		var res := build()
@@ -125,6 +126,7 @@ func layer(layer_id: StringName) -> GSPhysicsLayer:
 ## Zero rather than an error because this is called from `_ready` on hundreds of nodes,
 ## and a body with `collision_layer = 0` is invisible to every query — which is a loud,
 ## findable symptom. The warning names the layer.
+# hot-script: hook asked by gs-sim only where a game overrides it. Per-tick work here: WRITE IT IN RUST.
 func layer_mask(layer_id: StringName) -> int:
 	_ensure_built()
 	var l: GSPhysicsLayer = _by_id.get(layer_id, null)

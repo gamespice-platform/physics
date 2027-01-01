@@ -42,6 +42,7 @@ func reached() -> void:
 
 
 ## Whether a call made now would wait for the next tick.
+# hot-script: hook asked by gs-sim only where a game overrides it. Per-tick work here: WRITE IT IN RUST.
 func waits() -> bool:
 	return armed and not bool(in_step.call())  # perf-lint: allow dynamic_call the gate exists to run queued callables
 
