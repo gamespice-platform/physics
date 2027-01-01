@@ -35,7 +35,7 @@ addons/gs_physics/core/gs_physics_surface_set.gd::has::hot_gdscript	2
 addons/gs_physics/core/gs_physics_surface_set.gd::is_liquid::hot_gdscript	2
 addons/gs_physics/core/gs_physics_surface_set.gd::is_swimmable::hot_gdscript	2
 addons/gs_physics/core/gs_physics_surface_set.gd::is_volume::hot_gdscript	2
-addons/gs_physics/core/gs_physics_surface_set.gd::material_of::hot_gdscript	4
+addons/gs_physics/core/gs_physics_surface_set.gd::material_of::hot_gdscript	1
 addons/gs_physics/core/gs_physics_surface_set.gd::standard::hot_gdscript	5
 addons/gs_physics/core/gs_physics_surface_set.gd::tag::hot_gdscript	2
 addons/gs_physics/runtime/gs_physics_query.gd::_decorate::hot_gdscript	5
