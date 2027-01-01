@@ -60,6 +60,7 @@ static func make(
 
 
 ## The single-bit mask for this layer, or 0 while it is unassigned.
+# hot-script: rules runs once at load or setup: called while a layout is built. Per-tick work here: WRITE IT IN RUST.
 func mask() -> int:
 	return 0 if bit < 0 else (1 << bit)
 
