@@ -1,7 +1,6 @@
 # gd-native
 # Baselines only shrink: scripts/<gate> --update lowers or drops entries and refuses to add.
 addons/gs_physics/core/gs_physics_layer.gd::_names::hot_gdscript	4
-addons/gs_physics/core/gs_physics_layer.gd::mask::hot_gdscript	1
 addons/gs_physics/core/gs_physics_layout.gd::all_mask::hot_gdscript	5
 addons/gs_physics/core/gs_physics_layout.gd::collides::hot_gdscript	5
 addons/gs_physics/core/gs_physics_layout.gd::collision_mask::hot_gdscript	11
